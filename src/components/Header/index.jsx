@@ -9,7 +9,6 @@ const links = [
     { id: "projetos", label: "PROJETOS" },
     { id: "unesp", label: "UNESP" },
     { id: "contato", label: "CONTATO" },
-    { id: "referencias", label: "REFERENCIAS" }
 ];
 
 const Header = () => {
@@ -96,7 +95,7 @@ const Header = () => {
                 aria-label="Navegação principal"
                 className={`pointer-events-auto flex h-[15vh] w-full items-center justify-end px-4 transition-colors duration-300 ${
                     foraDaHome
-                        ? " border-escuro bg-escuro shadow-sm"
+                        ? "border-escuro bg-escuro shadow-sm"
                         : "bg-transparent"
                 }`}
             >
