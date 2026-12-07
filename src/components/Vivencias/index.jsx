@@ -5,11 +5,11 @@ const vivenciasPessoais = [
     id: "vivencia-01",
     numero: "01",
     titulo: "Ritmo, Sincronia e Coletivo",
-    contexto: "Bateria Universitária • Lobateria Show",
+    contexto: "Bateria Universitária • Lobateria",
     descricao:
       "Participar da bateria universitária exige escuta ativa, disciplina nos ensaios e sincronia entre dezenas de pessoas com funções diferentes. Na Engenharia de Produção, essa vivência se traduz na compreensão de que um sistema só performa bem quando cada etapa opera em ritmo alinhado e com comunicação clara.",
     imagem:
-      "https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?auto=format&fit=crop&w=600&q=80",
+      "bateria.jpg",
     alt: "Trabalho em equipe e sincronia musical",
   },
   {
@@ -20,7 +20,7 @@ const vivenciasPessoais = [
     descricao:
       "Ouvir e analisar obras como o álbum Clube da Esquina (NASCIMENTO; BORGES, 1972) mostra como diferentes estilos, instrumentos e visões individuais podem se articular em um projeto coeso, sem anular a identidade de cada parte. Na Engenharia de Produção, essa sensibilidade artística reforça a capacidade de enxergar padrões, equilibrar variáveis distintas e integrar pessoas em torno de um resultado harmônico e bem estruturado.",
     imagem:
-      "https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=600&q=80",
+      "jorge.jpg",
     alt: "Música, arte e construção coletiva",
   },
   {
