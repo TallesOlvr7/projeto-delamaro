@@ -9,6 +9,7 @@ const links = [
     { id: "projetos", label: "PROJETOS" },
     { id: "unesp", label: "UNESP" },
     { id: "contato", label: "CONTATO" },
+    { id: "referencias", label: "REFERENCIAS" }
 ];
 
 const Header = () => {

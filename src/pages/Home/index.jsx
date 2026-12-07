@@ -5,6 +5,7 @@ import Academica from "../../components/Academica/index.jsx";
 import Projetos from "../../components/Projetos/index.jsx";
 import Unesp from "../../components/Unesp/index.jsx";
 import Footer from "../../components/Footer/index.jsx";
+import Referencias from "../../components/Referencias/index.jsx";
 import "../../index.css";
 import React from "react";
 
@@ -44,6 +45,12 @@ const Page = () => {
                     className="flex min-h-[70vh] w-full scroll-mt-[20vh] flex-col items-center justify-center border-b border-slate-200 bg-white px-6 py-16 text-center"
                 >
                     <Unesp />
+                </section>
+                  <section
+                    id="referencias"
+                    className="flex min-h-[70vh] w-full scroll-mt-[20vh] flex-col items-center justify-center border-b border-slate-200 bg-white px-6 py-16 text-center"
+                >
+                    <Referencias />
                 </section>
 
                
