@@ -3,7 +3,7 @@ import Home from "../../components/Home/index.jsx";
 import Sobre from "../../components/Sobre/index.jsx";
 import Academica from "../../components/Academica/index.jsx";
 import Projetos from "../../components/Projetos/index.jsx";
-import Vivencias from "../../components/Unesp/index.jsx";
+import Vivencias from "../../components/Vivencias/index.jsx";
 import Footer from "../../components/Footer/index.jsx";
 import Referencias from "../../components/Referencias/index.jsx";
 import "../../index.css";
