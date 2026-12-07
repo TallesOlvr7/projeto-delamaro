@@ -31,7 +31,7 @@ const vivenciasPessoais = [
     descricao:
       "Conciliar estudos, criação visual e desenvolvimento de aplicações pessoais ensinou a transformar ideias soltas em entregas estruturadas. Organizar prazos, cuidar dos detalhes e adaptar planos diante de imprevistos moldaram minha forma prática e analítica de conduzir projetos na engenharia.",
     imagem:
-      "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=600&q=80",
+      "inpe.jpg",
     alt: "Planejamento e organização de projetos",
   },
 ];
