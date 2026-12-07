@@ -10,10 +10,10 @@ const Footer = () => {
             06 / Contato
           </span>
           <h2 className="space-grotesk mt-2 text-3xl font-bold md:text-4xl">
-            Vamos conversar?
+            Entre em contato
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-slate-200 md:text-base">
-            Aberto a trocas sobre Engenharia de Produção, projetos, extensão
+            Aberto a ideias sobre Engenharia de Produção, projetos, extensão
             universitária e oportunidades.
           </p>
         </div>
