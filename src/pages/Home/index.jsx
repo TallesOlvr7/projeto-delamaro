@@ -3,7 +3,7 @@ import Home from "../../components/Home/index.jsx";
 import Sobre from "../../components/Sobre/index.jsx";
 import Academica from "../../components/Academica/index.jsx";
 import Projetos from "../../components/Projetos/index.jsx";
-import Unesp from "../../components/Unesp/index.jsx";
+import Vivencias from "../../components/Unesp/index.jsx";
 import Footer from "../../components/Footer/index.jsx";
 import Referencias from "../../components/Referencias/index.jsx";
 import "../../index.css";
@@ -44,7 +44,7 @@ const Page = () => {
                     id="unesp"
                     className="flex min-h-[70vh] w-full scroll-mt-[20vh] flex-col items-center justify-center border-b border-slate-200 bg-white px-6 py-16 text-center"
                 >
-                    <Unesp />
+                    <Vivencias />
                 </section>
                   <section
                     id="referencias"

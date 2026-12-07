@@ -19,6 +19,14 @@ const referenciasABNT = [
     ano: "1983.",
   },
   {
+    id: "nascimento-borges-1972",
+    autor: "NASCIMENTO, Milton; BORGES, Lô.",
+    titulo: "Clube da Esquina.",
+    local: "Rio de Janeiro:",
+    editora: "EMI-Odeon,",
+    ano: "1972. 2 discos sonoros (64 min).",
+  },
+  {
     id: "rocha-2004",
     autor: "ROCHA, Glauber.",
     subtitulo: "Eztetyka da Fome.",
@@ -45,7 +53,8 @@ const Referencias = () => {
           REFERÊNCIAS
         </h2>
         <p className="mt-3 text-slate-600">
-          Obras e documentos citados.
+          Obras e documentos citados ao longo da apresentação da trajetória
+          acadêmica, técnica e de extensão.
         </p>
       </div>
 

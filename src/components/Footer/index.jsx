@@ -21,7 +21,7 @@ const Footer = () => {
         {/* Logos redondos de E-mail, LinkedIn e GitHub */}
         <div className="flex items-center gap-4">
           <a
-            href="mailto:seu.email@exemplo.com"
+            href="mailto:tallescontact@gmail.com"
             aria-label="E-mail"
             title="E-mail"
             className="flex h-12 w-12 items-center justify-center rounded-full border-2 border-clara bg-claro text-white transition hover:scale-105 hover:bg-slate-200"
@@ -42,7 +42,7 @@ const Footer = () => {
           </a>
 
           <a
-            href="https://www.linkedin.com/in/seu-perfil"
+            href="https://www.linkedin.com/in/talles-oliveira-b343162b5"
             target="_blank"
             rel="noreferrer"
             aria-label="LinkedIn"

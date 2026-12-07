@@ -49,7 +49,7 @@ const Home = () => {
                             Para mais informações profissionais
                         </p>
                         <a
-                            href="https://www.linkedin.com/in/SEU-USUARIO"
+                            href="https://www.linkedin.com/in/talles-oliveira-b343162b5"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="space-grotesk mt-3 inline-flex items-center gap-2 rounded bg-claro px-6 py-3 text-sm font-semibold text-white shadow-xl/20 transition-all duration-300 hover:scale-105 hover:opacity-90"

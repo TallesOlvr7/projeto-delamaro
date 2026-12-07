@@ -7,7 +7,7 @@ const links = [
     { id: "sobre", label: "SOBRE" },
     { id: "academica", label: "VIDA ACADEMICA" },
     { id: "projetos", label: "PROJETOS" },
-    { id: "unesp", label: "UNESP" },
+    { id: "unesp", label: "VIVENCIAS" },
     { id: "contato", label: "CONTATO" },
 ];
 
