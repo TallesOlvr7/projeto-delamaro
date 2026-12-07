@@ -7,31 +7,23 @@ const projetosPorEtapa = [
     projetos: [
       {
         id: "em-01",
-        titulo: "Projeto 01",
+        titulo: "Júnior Achievement",
         descricao:
-          "Espaço reservado para narrar o fato, a experiência vivida e o aprendizado construído neste projeto durante o Ensino Médio.",
+          "Desenvolvemos uma proposta focada em soluções sustentáveis para reduzir a poluição. A ideia do meu grupo foi pensar em um catalisador automotivo mais eficiente, o que me exigiu olhar para o problema sob a ótica da viabilidade técnica, do impacto ambiental e da organização das etapas. Assumir o papel de liderança nesse processo foi um primeiro exercício concreto de coordenação de pessoas e alinhamento de ideias, competência central na Engenharia de Produção para conduzir equipes rumo a um objetivo comum.",
         imagem:
           "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=600&q=80",
         alt: "Imagem do Projeto 01 do Ensino Médio",
       },
       {
         id: "em-02",
-        titulo: "Projeto 02",
+        titulo: "Eletiva — Caixa DaVinci",
         descricao:
-          "Espaço reservado para narrar o fato, a experiência vivida e o aprendizado construído neste projeto durante o Ensino Médio.",
+          "A participação na eletiva aprofundou meu contato com a história da arte e reforçou a importância de valorizar a cultura como dimensão humana e formativa. Essa vivência dialoga com a perspectiva crítica de Glauber Rocha (1965), ao mostrar que a cultura e a identidade não são detalhes periféricos, mas partes essenciais de quem somos e de como enxergamos os desafios ao redor.",
         imagem:
           "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=600&q=80",
         alt: "Imagem do Projeto 02 do Ensino Médio",
       },
-      {
-        id: "em-03",
-        titulo: "Projeto 03",
-        descricao:
-          "Espaço reservado para narrar o fato, a experiência vivida e o aprendizado construído neste projeto durante o Ensino Médio.",
-        imagem:
-          "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=600&q=80",
-        alt: "Imagem do Projeto 03 do Ensino Médio",
-      },
+     
     ],
   },
   {
@@ -40,31 +32,23 @@ const projetosPorEtapa = [
     projetos: [
       {
         id: "etec-01",
-        titulo: "Projeto 01",
+        titulo: "Apresentação sobre artista e música",
         descricao:
-          "Espaço reservado para narrar o fato, a experiência prática e a conexão com a formação técnica na Etec.",
+          "Realizar uma apresentação ligada à música e à trajetória artística permitiu conectar minha vivência cultural com a expressão e a comunicação em público. Essa experiência ajudou a perceber como a dimensão pessoal e cultural influencia a forma como nos comunicamos, nos engajamos e atuamos em ambientes de trabalho e projetos coletivos.",
         imagem:
           "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=600&q=80",
         alt: "Imagem do Projeto 01 da Etec",
       },
       {
         id: "etec-02",
-        titulo: "Projeto 02",
+        titulo: "TCC — Sistema de agendamento de horários para barbearia",
         descricao:
-          "Espaço reservado para narrar o fato, a experiência prática e a conexão com a formação técnica na Etec.",
+          "O desenvolvimento de um sistema de agendamento web reuniu aplicação técnica em desenvolvimento web, organização de requisitos e entrega de uma solução funcional para um cenário real. Além da parte técnica, o projeto exigiu liderança, tomada de decisão diante de imprevistos e postura para apresentações formais — habilidades que na Engenharia de Produção se traduzem na capacidade de estruturar soluções, defender escolhas com clareza e responder por entregas.",
         imagem:
           "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=80",
         alt: "Imagem do Projeto 02 da Etec",
       },
-      {
-        id: "etec-03",
-        titulo: "Projeto 03",
-        descricao:
-          "Espaço reservado para narrar o fato, a experiência prática e a conexão com a formação técnica na Etec.",
-        imagem:
-          "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=600&q=80",
-        alt: "Imagem do Projeto 03 da Etec",
-      },
+  
     ],
   },
   {
@@ -73,27 +57,27 @@ const projetosPorEtapa = [
     projetos: [
       {
         id: "fatec-01",
-        titulo: "Projeto 01",
+        titulo: "Monitoria",
         descricao:
-          "Espaço reservado para narrar o fato, o desenvolvimento tecnológico e a reflexão gerada na Fatec.",
+          "A atuação na monitoria fortaleceu o domínio de conceitos e a capacidade de explicar conteúdos de forma clara e acessível para outros estudantes. Na Engenharia de Produção, saber traduzir ideias técnicas para diferentes níveis de entendimento é fundamental para trabalhar com equipes multidisciplinares e alinhar processos.",
         imagem:
           "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
         alt: "Imagem do Projeto 01 da Fatec",
       },
       {
         id: "fatec-02",
-        titulo: "Projeto 02",
+        titulo: "Projeto Integrador",
         descricao:
-          "Espaço reservado para narrar o fato, o desenvolvimento tecnológico e a reflexão gerada na Fatec.",
+          "O Projeto Integrador consolidou a prática de unir diferentes disciplinas em uma entrega estruturada, trabalhando planejamento, divisão de tarefas, integração de partes do sistema e cumprimento de prazos. É uma experiência que antecipa a lógica sistêmica da Engenharia de Produção, em que cada componente afeta o desempenho global do projeto.",
         imagem:
           "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80",
         alt: "Imagem do Projeto 02 da Fatec",
       },
       {
         id: "fatec-03",
-        titulo: "Projeto 03",
+        titulo: "Estágio no INPE",
         descricao:
-          "Espaço reservado para narrar o fato, o desenvolvimento tecnológico e a reflexão gerada na Fatec.",
+          "A atuação no Instituto Nacional de Pesquisas Espaciais (INPE) aproximou a rotina acadêmica do ambiente profissional e científico real, evidenciando a importância da responsabilidade, da comunicação objetiva e do rigor em processos organizacionais. Observar fluxos de trabalho de alta exigência técnica na prática reforçou como a organização e o comprometimento individual sustentam a eficiência coletiva — visão essencial para a Engenharia de Produção.",
         imagem:
           "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=600&q=80",
         alt: "Imagem do Projeto 03 da Fatec",
@@ -106,31 +90,23 @@ const projetosPorEtapa = [
     projetos: [
       {
         id: "unesp-01",
-        titulo: "Projeto 01",
+        titulo: "Conhecimento em Engenharia",
         descricao:
-          "Espaço reservado para narrar o fato, a vivência em Engenharia de Produção e o impacto na sua visão como engenheiro.",
+          "Na graduação em Engenharia de Produção na UNESP, os projetos e atividades acadêmicas passaram a integrar análise quantitativa, organização de processos, gestão e tomada de decisão baseada em critérios. A proposta deixa de ser apenas resolver uma tarefa isolada e passa a compreender como sistemas produtivos, recursos e pessoas se articulam para gerar eficiência e qualidade.",
         imagem:
           "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=600&q=80",
         alt: "Imagem do Projeto 01 da UNESP",
       },
       {
         id: "unesp-02",
-        titulo: "Projeto 02",
+        titulo: "Projeto de extensão",
         descricao:
-          "Espaço reservado para narrar o fato, a vivência em Engenharia de Produção e o impacto na sua visão como engenheiro.",
+          "A participação em extensão universitária — como o trabalho junto aos conselhos municipais e às demandas locais — conectou a engenharia às necessidades concretas da sociedade. Nessa perspectiva, a extensão deixa de ser uma via de mão única para se tornar prática dialógica e troca de saberes com a comunidade (FREIRE, 1983), reforçando o compromisso social da profissão e a leitura crítica sobre a realidade do território antes de propor qualquer intervenção.",
         imagem:
           "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=80",
         alt: "Imagem do Projeto 02 da UNESP",
       },
-      {
-        id: "unesp-03",
-        titulo: "Projeto 03",
-        descricao:
-          "Espaço reservado para narrar o fato, a vivência em Engenharia de Produção e o impacto na sua visão como engenheiro.",
-        imagem:
-          "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80",
-        alt: "Imagem do Projeto 03 da UNESP",
-      },
+      
     ],
   },
 ];
@@ -172,14 +148,7 @@ const Projetos = () => {
                     key={projeto.id}
                     className="flex flex-col items-start gap-6 sm:flex-row sm:items-center md:gap-10"
                   >
-                    {/* Quadrado da imagem à esquerda */}
-                    <div className="h-36 w-36 shrink-0 overflow-hidden rounded-2xl border-2 border-escura bg-slate-100 shadow-sm md:h-44 md:w-44">
-                      <img
-                        src={projeto.imagem}
-                        alt={projeto.alt}
-                        className="h-full w-full object-cover"
-                      />
-                    </div>
+                
 
                     {/* Título e texto à direita */}
                     <div className="flex-1 text-left">
