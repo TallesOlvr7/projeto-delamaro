@@ -45,8 +45,7 @@ const Referencias = () => {
           REFERÊNCIAS
         </h2>
         <p className="mt-3 text-slate-600">
-          Obras e documentos citados ao longo da apresentação da trajetória
-          acadêmica, técnica e de extensão.
+          Obras e documentos citados.
         </p>
       </div>
 
