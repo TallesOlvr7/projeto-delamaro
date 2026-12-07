@@ -70,7 +70,7 @@ const Sobre = () => {
       <div className="grid grid-cols-1 items-center gap-10 md:grid-cols-2 md:gap-12">
         <div className="order-2 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm md:order-1">
           <img
-            src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=80"
+            src="unesp-amor.jpg"
             alt="Trabalho colaborativo e desenvolvimento de ideias"
             className="h-72 w-full object-cover md:h-80"
           />
